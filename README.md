@@ -31,19 +31,19 @@ Back to the [main README](https://github.com/VDiPaola/Kickerino-releases).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VDiPaola/Kickerino-releases/stats/updates-dark.svg">
-  <img alt="Line chart of cumulative update package downloads over time. Total: 201." src="https://raw.githubusercontent.com/VDiPaola/Kickerino-releases/stats/updates-light.svg">
+  <img alt="Line chart of cumulative update package downloads over time. Total: 202." src="https://raw.githubusercontent.com/VDiPaola/Kickerino-releases/stats/updates-light.svg">
 </picture>
 
 ## Current totals
 
-As of 2026-12-17 (latest release: v1.3.4).
+As of 2026-12-18 (latest release: v1.3.4).
 
 | Release file | Downloads |
 |---|---|
 | Windows Setup | 264 |
 | Windows Portable | 102 |
 | Linux AppImage | 60 |
-| Windows updates | 168 |
+| Windows updates | 169 |
 | Linux updates | 33 |
 
 ## How the data is collected
